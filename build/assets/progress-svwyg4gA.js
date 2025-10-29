@@ -1,0 +1,11 @@
+import{c as y,r as v,j as l,a as $,P as f,k as I}from"./index-CbXVDesK.js";/**
+ * @license lucide-react v0.487.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const M=[["path",{d:"M3 3v16a2 2 0 0 0 2 2h16",key:"c24i48"}],["path",{d:"M18 17V9",key:"2bz60n"}],["path",{d:"M13 17V5",key:"1frdt8"}],["path",{d:"M8 17v-3",key:"17ska0"}]],L=y("chart-column",M);var u="Progress",d=100,[_]=$(u),[E,V]=_(u),m=v.forwardRef((r,e)=>{const{__scopeProgress:n,value:t=null,max:a,getValueLabel:h=j,...N}=r;(a||a===0)&&!c(a)&&console.error(C(`${a}`,"Progress"));const o=c(a)?a:d;t!==null&&!p(t,o)&&console.error(R(`${t}`,"Progress"));const s=p(t,o)?t:null,b=i(s)?h(s,o):void 0;return l.jsx(E,{scope:n,value:s,max:o,children:l.jsx(f.div,{"aria-valuemax":o,"aria-valuemin":0,"aria-valuenow":i(s)?s:void 0,"aria-valuetext":b,role:"progressbar","data-state":P(s,o),"data-value":s??void 0,"data-max":o,...N,ref:e})})});m.displayName=u;var g="ProgressIndicator",x=v.forwardRef((r,e)=>{const{__scopeProgress:n,...t}=r,a=V(g,n);return l.jsx(f.div,{"data-state":P(a.value,a.max),"data-value":a.value??void 0,"data-max":a.max,...t,ref:e})});x.displayName=g;function j(r,e){return`${Math.round(r/e*100)}%`}function P(r,e){return r==null?"indeterminate":r===e?"complete":"loading"}function i(r){return typeof r=="number"}function c(r){return i(r)&&!isNaN(r)&&r>0}function p(r,e){return i(r)&&!isNaN(r)&&r<=e&&r>=0}function C(r,e){return`Invalid prop \`max\` of value \`${r}\` supplied to \`${e}\`. Only numbers greater than 0 are valid max values. Defaulting to \`${d}\`.`}function R(r,e){return`Invalid prop \`value\` of value \`${r}\` supplied to \`${e}\`. The \`value\` prop must be:
+  - a positive number
+  - less than the value passed to \`max\` (or ${d} if no \`max\` prop is set)
+  - \`null\` or \`undefined\` if the progress is indeterminate.
+
+Defaulting to \`null\`.`}var k=m,w=x;function D({className:r,value:e,...n}){return l.jsx(k,{"data-slot":"progress",className:I("bg-primary/20 relative h-2 w-full overflow-hidden rounded-full",r),...n,children:l.jsx(w,{"data-slot":"progress-indicator",className:"bg-primary h-full w-full flex-1 transition-all",style:{transform:`translateX(-${100-(e||0)}%)`}})})}export{L as C,D as P};
